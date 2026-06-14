@@ -19,4 +19,7 @@ public class AdministrarClientes {
         }
     }//para la opcion 3 mostrar clientes
 
+    public List<Cliente> getclientes(){
+        return clientes;
+    }
 }

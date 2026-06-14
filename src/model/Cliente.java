@@ -1,13 +1,22 @@
 package model;
 
-public class Cliente {
-    private String nombre;
+import java.util.ArrayList;
+import java.util.List;
+
+public class Cliente extends Persona{
+    //herada String nombre
 
     public Cliente(String nombre) {
-        this.nombre = nombre;
+        super(nombre);
     }
 
-    public String getNombre() {
+
+    /*public String getNombre() {
         return nombre;
+    }*/
+    private List<Entrada> entradas = new ArrayList<>();
+
+    public List<Entrada> getEntradas(){
+        return entradas;
     }
 }
